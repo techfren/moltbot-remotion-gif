@@ -3,5 +3,10 @@ dist
 .DS_Store
 .env
 
+# Ignore headless shell binaries (173MB+ - exceeds GitHub's 100MB limit)
+**/chrome-headless-shell
+**/headless-shell
+**/*.headless-shell
+
 # Ignore the output video from Git but not videos you import into src/.
 out
