@@ -5,12 +5,13 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="MyComp"
+        id="MoltbotStonks"
         component={MyComposition}
-        durationInFrames={60}
+        durationInFrames={90}
         fps={30}
         width={1280}
         height={720}
+        defaultProps={{}}
       />
     </>
   );
