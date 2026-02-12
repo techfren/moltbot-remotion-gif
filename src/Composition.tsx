@@ -5,7 +5,7 @@ const STONKS_GIF_URL = "https://media.tenor.com/wjS2sXen8iMAAAAC/stonks-up-stong
 
 export const MyComposition = () => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps } = useVideoConfig();
 
   // Spring animation for text entrance (bouncy)
   const textEntrance = spring({
